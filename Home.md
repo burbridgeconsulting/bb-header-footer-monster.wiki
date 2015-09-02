@@ -6,20 +6,10 @@ Thanks to [Dan Frybort](https://www.facebook.com/danfrybort) for the initial sum
 
 ## Problem Summary
 
-### ISSUE
+Beaver Builder Pro plugin provides remarkable flexibility in terms of individual page content area, but lacks a way of defining repeating headers and footers. This means people either have to: (1) Manually add BB header and footer rows on a per-page or per-post basis; (2) duplicate pages or posts in the Dashboard that already have the desired layout; (3) utilize a separate means of implementing headers and footers.
 
-1. We want more flexibility to be able to design more unique custom headers and footers using BB modules and rows
-2. We want to set these globally (without having to dig into code) so they appear automatically when creating new pages and posts
-3. We want to know that these headers and footers will feature the correct header / footer HTML markup as Russell describes. 
-4. We want the flexibility to override this global template on a page by page basis
+Solution (1) works for a small number of pages (especially with the introduction of global modules), but is not so workable for large sites, or legacy sites.
 
-### SOLUTION
+Solution (2) is elegant, but not user-friendly for clients, or very blog-friendly.
 
-1. BB keeps a global library of rows and modules
-2. In the customizer, we would be able to select a custom header and footer, selecting particular rows/modules to make up the new global page template
-3. BB would make sure that these global items would integrate into the proper HTML templates with correct markup
-3. On a page by page basis we would be able to override the global template header/footer with another global element
-
-### ADVANCED SOLUTION
-
-Ability to set and build not just a general page template from the customizer but other templates such as landing page, blog, shop etc
+Solution (3) means relying on another theme or builder framework that does implement header and footer configuration (whether by means of a builder, or other means). This has the disadvantage of requiring another full set of code (and perhaps another investment), and having to "task-switch" more often between method of layout, rather than than staying within the friendly, and flexible, Beaver Builder Pro system.
